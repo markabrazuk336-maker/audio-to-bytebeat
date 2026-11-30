@@ -1,0 +1,2 @@
+miniaudio==1.73
+rich==15.0.0

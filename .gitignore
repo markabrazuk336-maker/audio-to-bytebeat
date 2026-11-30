@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+/output/
+/.m4a-*/
+*.bak
+/*.mp3
+/*.m4a
+/*.wav
+/*.flac
+/*.ogg
+/*.zip
+/PROMPT.txt
+/site-check.html
+/site-worklet-check.js
